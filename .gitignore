@@ -12,6 +12,7 @@ next-env.d.ts
 .DS_Store
 .idea
 npm-debug.log*
+.ua
 
 # secrets: env files, and private keys as a safety net
 .env*
